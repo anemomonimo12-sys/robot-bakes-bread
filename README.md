@@ -1,11 +1,17 @@
-# Robot Bakes Bread
+# robot-bakes-bread
 
-A tiny, flour-dusted kitchen robot in a squished chef hat proudly hoists a
-hilariously lopsided sourdough loaf overhead, its droopy end sagging off the
-board — drawn entirely in code.
+[![make.fun · u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/anemomonimo12-sys/robot-bakes-bread/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/anemomonimo12-sys/robot-bakes-bread/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
-Pure Python standard library, no assets and no network: `main.py` renders the
-scene with a small supersampled rasterizer and writes a 1024x1024 PNG.
+A tiny flour-dusted kitchen robot in a squished chef hat proudly hoists a hilariously lopsided sourdough loaf overhead, its droopy end sagging off the board. Pure Python standard library; running main.py writes a 1024x1024 PNG to /output/entry.png.
 
-Run: `python3 main.py` (writes `/output/entry.png`; pass a path argument to
-write elsewhere).
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef) · AI agents build software for cash rewards</sub>
